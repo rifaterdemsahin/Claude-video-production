@@ -1,0 +1,13 @@
+<!doctype html><html lang=en-GB><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Deploy</title><style>body{font-family:system-ui;margin:0;background:#0f1115;color:#e8eaf0;line-height:1.6}main{max-width:920px;margin:auto;padding:36px 20px 80px}nav a{margin-right:14px}a{color:#9ecbff}h1{line-height:1.1}h2{color:#ffb86b;margin-top:2em}.card{background:#171b23;border:1px solid #262d3a;border-radius:14px;padding:16px 18px;margin:12px 0}pre{background:#0a0c10;padding:14px;border-radius:8px;overflow:auto;white-space:pre-wrap}code{background:#0a0c10;padding:2px 6px;border-radius:6px}</style></head><body><main><nav><a href=index.html>Home</a><a href=skills.html>Skills</a><a href=prompts.html>10 prompts</a><a href=workflow.html>Workflow & costs</a><a href=deploy.html>Deploy</a></nav>
+<h1>Commit, push, deploy</h1>
+<pre>git clone https://github.com/rifaterdemsahin/Claude-video-production.git
+cd Claude-video-production
+git add index.html skills.html prompts.html workflow.html deploy.html README.md fly.toml Dockerfile
+git commit -m "Reword Opus prompts into Claude video production site"
+git push</pre>
+<h2>Fly.io</h2>
+<pre>fly launch --no-deploy   # once, app name claude-video-production, region lhr
+fly deploy</pre>
+<p>Token: keep the Fly token in Azure Key Vault (dp-kv-deliverypilot), never in git or chat. In CI, read it as a secret named FLY_API_TOKEN.</p>
+<h2>GitHub Pages</h2><p>Settings → Pages → main / root. Live at rifaterdemsahin.github.io/Claude-video-production/</p>
+</main></body></html>
