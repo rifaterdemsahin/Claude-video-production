@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Video Production — prompts, skills and builds</title>
+<meta name="description" content="How to make videos with Claude: story films, code-generated video, editing workflows, ten starter builds, costs and deployment.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;margin:0;background:#0f1115;color:#e8eaf0;line-height:1.6}
+main{max-width:920px;margin:auto;padding:40px 20px 80px}
+h1{font-size:2.4rem;line-height:1.1} h2{margin-top:2.2em;color:#ffb86b} h3{color:#9ecbff}
+.card{background:#171b23;border:1px solid #262d3a;border-radius:14px;padding:18px 20px;margin:14px 0}
+code,pre{background:#0a0c10;border:1px solid #262d3a;border-radius:8px}
+code{padding:2px 6px} pre{padding:14px;overflow:auto}
+a{color:#9ecbff}.tag{display:inline-block;background:#262d3a;border-radius:999px;padding:2px 10px;margin:2px;font-size:.85em}
+</style>
+</head>
+<body><main>
+<h1>Claude Video Production</h1>
+<p>Make videos with Claude as your writer, director and coder. Claude does not render film by itself — it writes the story, the shot list, the prompts for image/video models, and the code (HTML canvas, Remotion, FFmpeg scripts) that assembles the final video. You stay in control of taste, budget and the final cut.</p>
+<p><span class="tag">Story film</span><span class="tag">Video with code</span><span class="tag">Flow Edit</span><span class="tag">Daily ideas</span></p>
+
+<h2>How to use this</h2>
+<div class="card"><strong>1. The plan.</strong> Ask Claude for a one-page treatment: hook, beats, characters, visual style, length, aspect ratio (16:9, 9:16 or 1:1) and where it will be published.</div>
+<div class="card"><strong>2. One picture.</strong> Generate or draw one hero frame first. If that single image does not sell the idea, fix the idea before spending on motion.</div>
+<div class="card"><strong>3. The whole video.</strong> Turn the hero frame into shots: image-to-video clips, code animation, or edited footage. Keep each shot short, name files by scene, and let Claude write the edit list.</div>
+<div class="card"><strong>4. New ideas every day.</strong> Keep a prompt bank. Ask Claude for ten variations a day, score them, and only produce the winner.</div>
+
+<h2>Skills to give Claude</h2>
+<ul>
+<li><strong>Story film:</strong> logline, three-act beats, dialogue, voiceover script, shot list with camera moves.</li>
+<li><strong>Flow Edit:</strong> transcript-first editing — cut on sentences, remove filler, add captions, B-roll and music cues.</li>
+<li><strong>Make a video with code:</strong> HTML/CSS/canvas animation, SVG scenes, Remotion compositions, FFmpeg commands for trim, captions, loudness and export.</li>
+<li><strong>Prompt engineering:</strong> consistent characters, seed/style references, negative prompts, and per-shot motion prompts.</li>
+</ul>
+
+<h2>The ten starter builds</h2>
+<ol>
+<li><strong>Night race</strong> — neon street race, fast cuts, engine sound design.</li>
+<li><strong>Video edit</strong> — re-cut existing footage with a new story.</li>
+<li><strong>Drawing to toy</strong> — a child's drawing becomes a 3D-looking toy.</li>
+<li><strong>House you can redesign</strong> — room makeover in stages.</li>
+<li><strong>Longboard game</strong> — side-scrolling game-style ride.</li>
+<li><strong>Change the year</strong> — same street across decades.</li>
+<li><strong>Painting comes alive</strong> — classic art starts moving.</li>
+<li><strong>Submarine</strong> — deep-sea journey, one continuous shot.</li>
+<li><strong>Ants</strong> — macro world, tiny heroes, big stakes.</li>
+<li><strong>Hand-drawn cartoon</strong> — sketch lines animate themselves.</li>
+</ol>
+
+<h2>Example prompt</h2>
+<pre>You are my video director. Make a 30-second vertical (9:16) story film
+about [idea]. Give me: 1) logline, 2) six shots with image prompt +
+motion prompt for each, 3) voiceover script under 70 words,
+4) caption text per shot, 5) an FFmpeg command to join the clips
+with captions and music at -14 LUFS. Keep characters consistent.</pre>
+
+<h2>How much does it cost?</h2>
+<ul>
+<li><strong>Claude:</strong> Free plan works for scripts and prompts; Pro/Max or API usage for long projects. Code-generated video (canvas/Remotion/FFmpeg) costs almost nothing per render — just your computer time.</li>
+<li><strong>Image/video models:</strong> the main cost. Budget per finished second, generate short test clips first, and only upscale winners. A 30-second short can range from a few pounds (code animation + stock) to tens of pounds (many AI video generations).</li>
+<li><strong>Hosting this page:</strong> GitHub Pages is free for a public repo. Fly.io / Railway / Vercel free or low-cost tiers also work for a static site.</li>
+<li><strong>Rule:</strong> set a per-video budget before generating, track generations in a spreadsheet, stop at the cap.</li>
+</ul>
+
+<h2>Deploy this site</h2>
+<pre>git clone https://github.com/rifaterdemsahin/Claude-video-production.git
+cd Claude-video-production
+# edit index.html, then:
+git add index.html README.md
+git commit -m "Update Claude video production guide"
+git push</pre>
+<p>GitHub Pages: repo Settings → Pages → Deploy from branch → <code>main</code> / root. Your site appears at <code>https://rifaterdemsahin.github.io/Claude-video-production/</code> within a few minutes.</p>
+
+<h2>Commit and push checklist</h2>
+<ul>
+<li>One change per commit, message says what and why.</li>
+<li>Never commit API keys, tokens or <code>.env</code> files.</li>
+<li>Check the page locally before pushing; check the live URL after.</li>
+</ul>
+<p>Built by Rifat Erdem Sahin. Reworded and expanded from the Opus prompts and skills notes, December 2026.</p>
+</main></body></html>
